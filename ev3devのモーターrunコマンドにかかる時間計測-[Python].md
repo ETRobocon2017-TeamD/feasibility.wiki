@@ -10,6 +10,18 @@ ev3devのpython EV3ライブラリにて モーターrunコマンドにかかる
 結果は以下
 
 <pre>
+         11750 function calls (11581 primitive calls) in 4.931 seconds
+
+   Ordered by: cumulative time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+     18/1    0.136    0.008    4.932    4.932 {built-in method exec}
+        1    0.189    0.189    4.932    4.932 timer_test.py:2(<module>)
+</pre>
+
+@m_tanaka さっきのcProfileを累積時間でなくて内部時間でソートした全内容です
+
+<pre>
          11750 function calls (11581 primitive calls) in 4.859 seconds
 
    Ordered by: internal time
